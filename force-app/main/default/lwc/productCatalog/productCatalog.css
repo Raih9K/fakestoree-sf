@@ -1,0 +1,125 @@
+.product-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fill, minmax(200px, 1fr));
+    gap: 16px;
+}
+
+.product-card {
+    background: #ffffff;
+    border: 0.5px solid #e5e7eb;
+    border-radius: 12px;
+    overflow: hidden;
+    cursor: pointer;
+    transition: border-color 0.15s ease, transform 0.1s ease;
+}
+
+.product-card:hover {
+    border-color: #0070d2;
+    transform: translateY(-2px);
+}
+
+.card-image-wrapper {
+    width: 100%;
+    height: 130px;
+    overflow: hidden;
+    background: #f3f4f6;
+}
+
+.card-image {
+    width: 100%;
+    height: 130px;
+    object-fit: cover;
+}
+
+.card-body {
+    padding: 12px 14px;
+}
+
+.card-title {
+    font-size: 12px;
+    font-weight: 500;
+    color: #111827;
+    margin: 0 0 2px;
+    white-space: nowrap;
+    overflow: hidden;
+    text-overflow: ellipsis;
+}
+
+.card-id {
+    font-size: 11px;
+    color: #9ca3af;
+    margin: 0 0 4px;
+}
+
+.card-price {
+    font-size: 18px;
+    font-weight: 600;
+    color: #0070d2;
+    margin: 0 0 8px;
+}
+
+.category-badge {
+    font-size: 11px;
+    padding: 2px 10px;
+    border-radius: 20px;
+    background: #e8f4fd;
+    color: #0c447c;
+    font-weight: 500;
+    white-space: nowrap;
+    overflow: hidden;
+    text-overflow: ellipsis;
+    display: inline-block;
+    max-width: 100%;
+}
+
+.product-detail-img {
+    width: 100%;
+    border-radius: 10px;
+    object-fit: cover;
+}
+
+.price-large {
+    font-size: 28px;
+    font-weight: 600;
+    color: #0070d2;
+}
+
+.detail-list {
+    margin: 0;
+}
+
+.detail-row {
+    display: grid;
+    grid-template-columns: 120px 1fr;
+    gap: 4px 12px;
+    padding: 6px 0;
+    border-bottom: 0.5px solid #f3f4f6;
+    font-size: 13px;
+}
+
+.detail-row dt {
+    color: #6b7280;
+    font-weight: 500;
+}
+
+.detail-row dd {
+    color: #111827;
+    margin: 0;
+    word-break: break-all;
+}
+
+.slug-text {
+    font-size: 11px;
+    font-family: monospace;
+    color: #374151;
+}
+
+.empty-state {
+    grid-column: 1 / -1;
+    text-align: center;
+    padding: 3rem;
+}
+
+.filter-bar {
+    align-items: flex-end;
+}
